@@ -31,9 +31,10 @@ WaitingList
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
-|Enqueue Entrants | Entrant |
-|Dequeue Entrants | |
+|Add Entrant | Entrant |
+|Remove Entrant | |
 |Provide view of waiting list | |
+|Draw Entrant | |
 
 Profile          
 ---------            
