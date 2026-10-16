@@ -1,3 +1,3 @@
-Class
-------
+Class |
+----------------------------
 Responsibility | Collaberator
