@@ -44,7 +44,6 @@ Profile
 |Provide view of entrant information | Administrator |
 |Update personal information | |
 |Delete profile | |
-| | |
 
 Campsite         
 ---------            
