@@ -134,3 +134,5 @@ Map
 - Lottery is first come first served? So just a queue?
 - Can a entrant re-rate a campsite upon subsequent visits
 - Where does the QR Code go?
+
+Note: CRC Card Peer designed in group: Cash dictating, Layomi consulting. As such only Cash in commit history
