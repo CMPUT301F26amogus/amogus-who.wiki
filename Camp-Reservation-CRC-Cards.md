@@ -129,10 +129,4 @@ Map
 |-------------- | -------------|
 | Provide map view of campsites | Campsite |
 
-*Note Questions and subjects that need clarifying
-- Are all user stories required? Map and Messaging fits under 'wow' factor, but is also in the user stories
-- Lottery is first come first served? So just a queue?
-- Can a entrant re-rate a campsite upon subsequent visits
-- Where does the QR Code go?
-
 Note: CRC Card Peer designed in group: Cash dictating, Layomi consulting. As such only Cash in commit history
