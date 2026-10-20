@@ -13,7 +13,7 @@ Lottery
 |-------------- | -------------|
 |Maintain a waiting list | WaitingList|
 |Entrants can join the lottery | Entrants |
-|Expire on a given date | |
+|Expire on a given date | Campsite |
 |Set number of lottery winners | |
 |Choose lottery winners from the WaitingList upon expiring | |
 |Notify Entrants of lottery win | |
