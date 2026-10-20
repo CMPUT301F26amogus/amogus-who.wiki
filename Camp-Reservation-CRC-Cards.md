@@ -24,7 +24,7 @@ LotteryNotification
 |Responsibility |  Collaborator|
 |-------------- | -------------|
 |Notify entrants of the option to decline a lottery win | Entrant |
-|Notify entrants of the option to accept a lottery win | |
+|Notify entrants of the option to accept a lottery win | Lottery |
 |Notify entrants of available reservation dates |  |
 
 WaitingList           
