@@ -14,18 +14,24 @@ Lottery
 |Maintain a waiting list | WaitingList|
 |Entrants can join the lottery | Entrants |
 |Expire on a given date | Campsite |
-|Set number of lottery winners | |
+|Set number of lottery winners | LotteryNotification |
 |Choose lottery winners from the WaitingList upon expiring | |
 |Notify Entrants of lottery win | |
 |Notify Entrants of lottery loss | |
 
-LotteryNotification     
+Notification
+---------
+|Responsibility | Collaborator|
+|-------------- | ------------|
+|Provide notification view  |  |
+
+LotteryNotification : Notification    
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
-|Notify entrants of the option to decline a lottery win | Entrant |
-|Notify entrants of the option to accept a lottery win | Lottery |
-|Notify entrants of available reservation dates |  |
+|Notify Entrants of the option to decline a lottery win | Entrant |
+|Notify Entrants of the option to accept a lottery win | Lottery |
+|Notify Entrants of available reservation dates |  |
 
 WaitingList           
 ---------            
@@ -66,8 +72,17 @@ CampsiteReservation
 |Make reservation | Entrants |
 |Reject reservation | CampsiteOwner |
 |Confirm reservation | Campsite |
-|Push notification on confirmation or rejection | |
+|Push notification on confirmation or cancellation | CampsiteReservationNotification |
 |Provide reservation information | |
+
+CampsiteReservationNotification
+---------
+|Responsibility | Collaborator|
+|-------------- | ------------|
+| Notify Entrant of reservation confirmation | CampsiteReservation |
+| Notify Entrant of reservation cancellation | Entrant |
+| Notify CampsiteOwner of reservation confirmation | CampsiteOwner |
+| Notify CampsiteOwner of reservation cancellation |  |
 
 Entrant       
 ---------            
