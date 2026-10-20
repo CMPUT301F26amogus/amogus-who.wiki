@@ -49,10 +49,10 @@ Campsite
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
-|Reserve campsite |Entrant |
+|Reserve campsite |CampsiteReservation |
 |Create campsite |CampsiteOwner |
 |Set expiry date |Lottery|
-|Update campsite details | |
+|Update campsite details* | |
 |Upload promotional images | |
 |Provide campsite details | |
 |Rate campsite | |
@@ -65,7 +65,7 @@ CampsiteReservation
 |-------------- | -------------|
 |Make reservation | Entrants |
 |Reject reservation | CampsiteOwner |
-|Confirm reservation | |
+|Confirm reservation | Campsite |
 |Push notification on confirmation or rejection | |
 |Provide reservation information | |
 
@@ -130,3 +130,4 @@ Map
 | Provide map view of campsites | Campsite |
 
 Note: CRC Card Peer designed in group: Cash dictating, Layomi consulting. As such only Cash in commit history
+- Append: Further changes dictated by Nathaniel.
