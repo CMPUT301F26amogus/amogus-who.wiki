@@ -1,0 +1,37 @@
+*October 22 Team Meeting
+
+10 parts
+1. Codebase - exist(?)
+2. Make sure front and back end connect to each other (MVC style)
+3. TA needs to see that there is reasonable progress every week
+4. Whenever we write code or use ai agents, make sure to properly cite it
+> > We’ll get a document about how to cite from the TA
+5. Need to add comments to code base
+6. Documentation
+>'Important'
+> > Once you start implementation your planning documents updates as things change
+7. Test cases
+> Each user story have their own definition of “done”
+> Test cases for each user story, label the User Story that each test case belongs to
+8. **Make a uml**
+9. Backlog usage and/or updates as tasks are completed
+10. Remember to change ui and storyboard as changes are made
+
+*** Wiki page, Meeting Notes
+- Add points/ ‘recordings’ of team meetings to the wiki
+- Review sprint progress
+- Meetings notes for sprint
+> - “What should we finish by next sprint?”
+> - “Did we finish what we set out to do the previous sprint?”
+> - “What can we change about how we did to improve progress”
+
+**make sure everyone is contributing to the project equally**
+
+Final demo - in December
+To be continued…
+
+**All Ui pages need to be labeled in the wiki and have desc.**
+
+We’ll get overall feedback for part 2 deliverables
+> Hard deadline for next Tuesday (27 Oct.)
+> Monday or Sunday if possible (26 or 25 Oct.)
