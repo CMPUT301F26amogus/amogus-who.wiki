@@ -1,4 +1,4 @@
-*October 22 Team Meeting
+# October 22 Team Meeting
 
 10 parts
 1. Codebase - exist(?)
@@ -17,7 +17,7 @@
 9. Backlog usage and/or updates as tasks are completed
 10. Remember to change ui and storyboard as changes are made
 
-*** Wiki page, Meeting Notes
+### Wiki page, Meeting Notes
 - Add points/ ‘recordings’ of team meetings to the wiki
 - Review sprint progress
 - Meetings notes for sprint
