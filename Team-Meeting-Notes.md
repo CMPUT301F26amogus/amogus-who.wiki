@@ -45,7 +45,7 @@ Attendees:
 Tasks Discussed:
 
 - Division into View and Model teams:
-> View: Adam, Cash, Nathaniel
+> View: Adam, Cash, Nathaniel (~10 views each)
 > Model: Layomi, Huiyan, Avery, Mo
 - Controllers and integration will be covered in the next meeting (next week)
 
