@@ -35,3 +35,16 @@ To be continued…
 We’ll get overall feedback for part 2 deliverables
 > Hard deadline for next Tuesday (27 Oct.)
 > Monday or Sunday if possible (26 or 25 Oct.)
+
+# October 27 Team Meeting
+Attendees:
+- Cash, Huiyan, Layomi, Nathaniel, Adam
+Tasks Discussed:
+- Division into View and Model teams:
+> View: Adam, Cash, Nathaniel
+> Model: Layomi, Huiyan, Avery, Mo
+- Controllers and integration will be covered in the next meeting (next week)
+Goals:
+- All model services relevant to the first-half user stories is complete with unit tests
+- All views are complete to a serviceable condition with unit tests
+> Serviceable meaning all actions are accessible from the view, though the visuals may be lacking
