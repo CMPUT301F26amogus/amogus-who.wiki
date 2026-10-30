@@ -36,6 +36,9 @@ We’ll get overall feedback for part 2 deliverables
 > Hard deadline for next Tuesday (27 Oct.)
 > Monday or Sunday if possible (26 or 25 Oct.)
 
+
+***
+
 # October 27 Team Meeting
 
 Attendees:
@@ -54,6 +57,8 @@ Goals:
 - All model services relevant to the first-half user stories is complete with unit tests
 - All views are complete to a serviceable condition with unit tests
 > Serviceable meaning all actions are accessible from the view, though the visuals may be lacking
+
+***
 
 # October 29 Team Meeting
 
@@ -80,7 +85,7 @@ Goals:
 - It is **important to attend team meetings** as **attendance effects the marks of the individual as well as the team**
 
 
-### Each member should has to contribute to some code
+### Each member has to contribute to some code
  - A member shouldn’t do nothing but non-coding chores
 
 
@@ -118,4 +123,4 @@ Goals:
 3. decide how classes relate to each other
 4. implement uml diagrams in code
    - write tests as functions are implemented to asses function correctness
-5. write tests for user stories to check if user story completion
+5. write tests for user stories to check if user story completion 
