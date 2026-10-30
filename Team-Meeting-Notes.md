@@ -54,3 +54,49 @@ Goals:
 - All model services relevant to the first-half user stories is complete with unit tests
 - All views are complete to a serviceable condition with unit tests
 > Serviceable meaning all actions are accessible from the view, though the visuals may be lacking
+
+# October 29 Team Meeting
+
+### Whenever someone is missing from the meeting they must contact the TA.
+- It is **important to attend team meetings** as **attendance effects the marks of the individual as well as the team**
+
+
+### Each member should has to contribute to some code
+ - A member shouldn’t do nothing but non-coding chores
+
+
+### For documentations
+- It should be updated based on progress
+   > - Crc cards
+   > - Uml
+   > - Etc
+- ‘ the app doesn’t really need to exactly conform to the ui diagrams’
+   > - However, ‘Once you finalize the UI in code, you then would update the diagrams with the ui rendered by the app’
+- **Make sure to update the image of the figma file in the wiki whenever changes are made**
+
+
+**All meetings should have meeting notes which are uploaded to the wiki**
+
+
+### Why dev branch?
+- To resolve merge conflicts without endangering main
+
+
+## Citing our code and AI usage
+- Ai usage
+   > - Ai model, date prompted, the promt, reason why the model was prompted (should be very detailed), and which file it was used it (eg used int [mainfile.kt](http://mainfile.kt/) in this function at line: …)
+   > - the more details the better
+      - **DO NOT USE AI FOR DOCUMENTATION**
+         **DO NOT USE FOR:**
+         - UI mockups
+         - Storyboard sequences
+         - Product backlogs
+         - CRC cards
+
+## proposed workflow
+1. go through user stories to decide skeleton functions needed to complete user stories
+2. use skeletons to draw uml class diagrams
+3. decide how classes relate to each other
+4. implement uml diagrams in code
+   - write tests as functions are implemented to asses function correctness
+5. write tests for user stories to check if user story completion
