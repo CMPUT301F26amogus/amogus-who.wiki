@@ -57,6 +57,25 @@ Goals:
 
 # October 29 Team Meeting
 
+### remember to add comments and documentation 
+- documentation
+``` 
+      /**
+      * 'short summary'
+      * 
+      * 'detailed description and/or uses'
+      * 
+      * '(if applicable) fail triggers and fail response'
+      *
+      * @param 'input variable name' 'description of the inputted variable'
+      * @return 'description of what was returned'
+      */ 
+      fun className(inputVariableName: Type) {
+         ... 
+         return..
+      }
+```
+
 ### Whenever someone is missing from the meeting they must contact the TA.
 - It is **important to attend team meetings** as **attendance effects the marks of the individual as well as the team**
 
