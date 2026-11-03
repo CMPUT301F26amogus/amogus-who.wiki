@@ -124,3 +124,24 @@ Goals:
 4. implement uml diagrams in code
    - write tests as functions are implemented to asses function correctness
 5. write tests for user stories to check if user story completion 
+
+# Nov 3rd Team Meeting
+
+Need to get backlog figured out; we decided to split the backlog into 2 parts.
+### Views
+Views are sorted by page, and each page is a Issue in the backlog.
+
+This means that people who work on views, will need to drag the page they are working on to the in progress section, each view "Issue" contains the specific objectives that need to be completed for that page, so reference the description for that Issue.
+
+### Models
+Models consist of functions that get and set the data within the database, and returns it to the controller. 
+Every task that needs to be completed for model will be stored in a *Sub-Issue* from the original user story.
+You can find every sub-issue that relates to model in the project backlog, they are all under the "Model" label, or you can just click the Model view.
+
+Every time someone wants to work on something in model, just move a model sub-issue into the "in progress" section of the backlog.
+*As of November 3rd, not all model sub-issues have been fully written yet*
+
+### Meeting times for the future
+In order to make meetings more consistent so that everyone participates, we propose a mandatory weekly meeting time; remaining undecided as of this meeting, follow up is still needed.
+
+Attendees of this meeting: Adam, Nathaniel, Avery, Huiyan
