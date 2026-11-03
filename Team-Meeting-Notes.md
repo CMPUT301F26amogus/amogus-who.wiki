@@ -141,6 +141,9 @@ You can find every sub-issue that relates to model in the project backlog, they 
 Every time someone wants to work on something in model, just move a model sub-issue into the "in progress" section of the backlog.
 *As of November 3rd, not all model sub-issues have been fully written yet*
 
+### Kdoc
+Functions should follow the proposed documentation method in the last meeting. Avery set up a automated workflow for the documentation compiled with kdoc every push to dev. This can be found under the page "documentation" in the wiki reference that for the project documentation when working. 
+
 ### Meeting times for the future
 In order to make meetings more consistent so that everyone participates, we propose a mandatory weekly meeting time; remaining undecided as of this meeting, follow up is still needed.
 
