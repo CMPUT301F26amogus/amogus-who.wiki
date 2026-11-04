@@ -18,3 +18,34 @@ override fun update(model: M) {
 
 # Edited Element Sequence
 <img width="100%" alt="Edit element diagram" src="https://github.com/user-attachments/assets/99102dab-49cd-43a8-93e1-19d058a196d5" />
+
+```kotlin
+// in the body of some model class
+/** editCampsite
+* makes changes to a specified campsite in the database
+*
+* @param old   a Campsite object that is to be changed in the database
+* @param new   a Campsite object that is to the updated version of the old one
+*/
+open fun editCampsite(old: Campsite, new: Campsite){
+   // change old to new in the database (think about editCity() for the ListCity Firebase Lab)
+   
+   /** after each data-altering function notifyObservers() should be called */
+   notifyObservers()
+}
+
+/** notifyObservers
+* calls the respective update() functions for all of it's observers
+*
+* goes through each view object in the observers list and calls it's respective update() function,
+* passing itself as the model parameter for update()
+*
+* observersList is the private list of views belonging to this model object
+* observer is an individual view object from observersList
+*/
+private fun notifyObservers() {
+   for (observer in observersList) {
+      observer.update(this)  // the model passes itself for the model parameter of update()
+   }
+}
+```
