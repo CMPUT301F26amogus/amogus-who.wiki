@@ -6,7 +6,7 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 ***
 
 ### Update() example
-** In the body of a view class **
+**In the body of a view class**
 ```kotlin
 /** update
 * uses the model object passed to it in order to call getter-functions to retrieve needed data
@@ -18,13 +18,13 @@ override fun update(model: M) {
    myData = model.getMyData()
 }
 ```
-** NOTE: ** the only time the view classes have an object of model and can call model functions is in update()
-   update() consists of ** ALL ** get-functions that any view will call of their model
+** **NOTE:** the only time the view classes have an object of model and can call model functions is in update()
+   update() consists of **ALL** get-functions that any view will call of their model
 
 ***
 
 ### getter-function example
-** In the body of a model class **
+** **In the body of a model class** **
 ```kotlin
 /** getMyData, some manner of getter-function
 *  grabs specified document of some data class and returns an object of said data class
@@ -51,7 +51,7 @@ open fun getMyData() {
 
 
 ### alter-data-function example
-** In the body of some model class **
+** **In the body of some model class** **
 ```kotlin
 /** editCampsite
 * makes changes to a specified campsite in the database
@@ -69,7 +69,7 @@ open fun editCampsite(old: Campsite, new: Campsite){
 ```
 
 ### Example of notify Observers()
-** In the body of the model super-class **
+** **In the body of the model super-class** **
 ```kotlin
 /** notifyObservers
 * calls the respective update() functions for all of it's observers
