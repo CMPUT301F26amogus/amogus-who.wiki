@@ -18,8 +18,9 @@ override fun update(model: M) {
    myData = model.getMyData()
 }
 ```
-** **NOTE:** the only time the view classes have an object of model and can call model functions is in update()
-   update() consists of **ALL** get-functions that any view will call of their model
+** **NOTE:** 
+- The only time the view classes have an object of model and can call model functions is in update().
+- update() consists of **ALL** get-functions that any view will call of their model.
 
 ***
 
