@@ -8,7 +8,6 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 ### Update() example
 ** In the body of a view class **
 ```kotlin
-in the body of some view class
 /** update
 * uses the model object passed to it in order to call getter-functions to retrieve needed data
 *
@@ -19,6 +18,8 @@ override fun update(model: M) {
    myData = model.getMyData()
 }
 ```
+** NOTE: ** the only time the view classes have an object of model and can call model functions is in update()
+   update() consists of ** ALL ** get-functions that any view will call of their model
 
 ***
 
