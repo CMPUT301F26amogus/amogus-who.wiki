@@ -6,8 +6,9 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 ***
 
 ### Update() example
+** In the body of a view class **
 ```kotlin
-// in the body of some view class
+in the body of some view class
 /** update
 * uses the model object passed to it in order to call getter-functions to retrieve needed data
 *
@@ -22,8 +23,8 @@ override fun update(model: M) {
 ***
 
 ### getter-function example
+** In the body of a model class **
 ```kotlin
-// in the body of some model class
 /** getMyData, some manner of getter-function
 *  grabs specified document of some data class and returns an object of said data class
 *  data class is dependent on what the getter-function is supposed to retrieve
@@ -49,8 +50,8 @@ open fun getMyData() {
 
 
 ### alter-data-function example
+** In the body of some model class **
 ```kotlin
-// in the body of some model class
 /** editCampsite
 * makes changes to a specified campsite in the database
 *
@@ -67,6 +68,7 @@ open fun editCampsite(old: Campsite, new: Campsite){
 ```
 
 ### Example of notify Observers()
+** In the body of the model super-class **
 ```kotlin
 /** notifyObservers
 * calls the respective update() functions for all of it's observers
