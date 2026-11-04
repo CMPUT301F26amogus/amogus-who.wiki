@@ -3,6 +3,10 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 # Update() Sequence 
 <img width="75%" alt="Update Function Diagram" src="https://github.com/user-attachments/assets/c83c5dd8-96d6-4577-a706-06b7493e218c" />
 
+***
+
+### Update() example
+**Example code for describing update()**
 ```kotlin
 // in the body of some view class
 /** update
@@ -16,9 +20,30 @@ override fun update(model: M) {
 }
 ```
 
+### getter-function example
+```kotlin
+// in the body of some model class
+/** getMyData, some manner of getter-function
+*  grabs specified document of some data class and returns an object of said data class
+*  data class is dependent on what the getter-function is supposed to retrieve
+*
+* @return output   an object of some data class that the getter-function was supposed to retrieve
+*/
+open fun getMyData() {
+   /** (think about lab 5) */
+   // access documents database
+   // ...
+   // val output = .toObject(...) 
+
+   return output
+}
+
+***
+
 # Edited Element Sequence
 <img width="100%" alt="Edit element diagram" src="https://github.com/user-attachments/assets/99102dab-49cd-43a8-93e1-19d058a196d5" />
 
+### alter-data-function example
 ```kotlin
 // in the body of some model class
 /** editCampsite
@@ -28,7 +53,8 @@ override fun update(model: M) {
 * @param new   a Campsite object that is to the updated version of the old one
 */
 open fun editCampsite(old: Campsite, new: Campsite){
-   // change old to new in the database (think about editCity() for the ListCity Firebase Lab)
+   /** change old to new in the database (think about editCity() for the ListCity Firebase Lab) */
+   // databaseRefrence.document(documentPath = old.id).set(new)
    
    /** after each data-altering function notifyObservers() should be called */
    notifyObservers()
