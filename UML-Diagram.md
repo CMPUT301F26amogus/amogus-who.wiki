@@ -20,6 +20,8 @@ override fun update(model: M) {
 }
 ```
 
+***
+
 ### getter-function example
 ```kotlin
 // in the body of some model class
