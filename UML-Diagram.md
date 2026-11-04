@@ -6,7 +6,6 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 ***
 
 ### Update() example
-**Example code for describing update()**
 ```kotlin
 // in the body of some view class
 /** update
@@ -39,11 +38,15 @@ open fun getMyData() {
 
    return output
 }
+```
 
 ***
 
 # Edited Element Sequence
-<img width="100%" alt="Edit element diagram" src="https://github.com/user-attachments/assets/99102dab-49cd-43a8-93e1-19d058a196d5" />
+
+ 
+<img width="100%" alt="Edit element diagram" src="https://github.com/user-attachments/assets/5d02180a-35aa-4fbb-9a54-3c38aaada2fe" />
+
 
 ### alter-data-function example
 ```kotlin
@@ -61,7 +64,10 @@ open fun editCampsite(old: Campsite, new: Campsite){
    /** after each data-altering function notifyObservers() should be called */
    notifyObservers()
 }
+```
 
+### Example of notify Observers()
+```kotlin
 /** notifyObservers
 * calls the respective update() functions for all of it's observers
 *
