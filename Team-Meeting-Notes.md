@@ -148,3 +148,6 @@ Functions should follow the proposed documentation method in the last meeting. A
 In order to make meetings more consistent so that everyone participates, we propose a mandatory weekly meeting time; remaining undecided as of this meeting, follow up is still needed.
 
 Attendees of this meeting: Adam, Nathaniel, Avery, Huiyan
+
+# Nov 5th Team Meeting (To be transcribed):
+https://docs.google.com/document/d/1FFzQ10_AajcFNiQZ9K8MoYUcVM3sZbX_gnGq7XXQTa0/edit?tab=t.0
