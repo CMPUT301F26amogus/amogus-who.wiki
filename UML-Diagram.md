@@ -88,5 +88,5 @@ private fun notifyObservers() {
 }
 ```
 
-<img width="1390" height="1069" alt="image" src="https://github.com/user-attachments/assets/d313e242-2ad5-48c3-ad32-0a8bab0e892e" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d313e242-2ad5-48c3-ad32-0a8bab0e892e" />
 
