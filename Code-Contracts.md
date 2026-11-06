@@ -10,6 +10,9 @@ Campsite Details Page:
 - Campsite TOS
 - Any additional Campsite Details
 
+FORMATTING MESSED UP SEE HERE: https://docs.google.com/document/d/1FFzQ10_AajcFNiQZ9K8MoYUcVM3sZbX_gnGq7XXQTa0/edit?tab=t.0 
+
+
 How Does each View connect to the model? / What does each view need out of the Model?
 What is my User ID, is the User an Entrant, Owner, or Admin
 On startup:
