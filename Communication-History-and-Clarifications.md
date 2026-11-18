@@ -29,3 +29,5 @@ A. A campsite owner can download the QR code as an image file so that they can p
 3. A user scans the QR code. The QR code lets the user navigate to the campsite's detailed information so that they can check the details. This page should also show a " Join the waiting list" button as well if the campsite has an active lottery.
 
 FYI: During the entire project period (that means, throughout all the parts), you should update CRC cards, UI mock-ups, Storyboards, and Product Backlog properly based on your codebase and progress. If you do not update those things, you will lose points.
+
+Q. US 03.11.01 -- What does it mean for an admin to be a campsite owner or entrant?
