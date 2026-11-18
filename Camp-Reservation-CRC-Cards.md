@@ -64,7 +64,7 @@ Campsite
 |Rate campsite | |
 *Details refers to: name, location, maximum occupancy, price, rating, promotional image, rules, cancellation policy, availability, and owner
 
-CampsiteReservation         
+Reservation         
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
@@ -74,7 +74,7 @@ CampsiteReservation
 |Push notification on confirmation or cancellation | CampsiteReservationNotification |
 |Provide reservation information | |
 
-CampsiteReservationNotification
+ReservationNotification
 ---------
 |Responsibility | Collaborator|
 |-------------- | ------------|
