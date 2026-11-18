@@ -153,7 +153,7 @@ Attendees of this meeting: Adam, Nathaniel, Avery, Huiyan
 https://docs.google.com/document/d/1FFzQ10_AajcFNiQZ9K8MoYUcVM3sZbX_gnGq7XXQTa0/edit?tab=t.0
 
 
-# November 18 Meeting Notes
+# November 17 Meeting Notes
 
 ## Attendance
 
