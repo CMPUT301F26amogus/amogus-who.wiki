@@ -151,3 +151,188 @@ Attendees of this meeting: Adam, Nathaniel, Avery, Huiyan
 
 # Nov 5th Team Meeting (To be transcribed):
 https://docs.google.com/document/d/1FFzQ10_AajcFNiQZ9K8MoYUcVM3sZbX_gnGq7XXQTa0/edit?tab=t.0
+
+
+# November 18 Meeting Notes
+
+## Attendance
+
+- [x] ~~Nathaniel~~  
+- [x] ~~Layomi~~  
+- [x] ~~Huiyan~~  
+- [x] ~~Avery~~  
+- [x] ~~Adam~~  
+- [x] ~~Cash~~  
+- [x] ~~Mo~~
+
+## Retrospective
+
+| What we accomplished | Where we went wrong |
+| :---- | :---- |
+| • view visuals are done (halfway point)<br> • database established and accessible<br> • navigation done<br> • integration tests made<br> • device ID recognition | • lack of communication<br> • no idea what to expect from other members<br> • unaware of structural changes<br> • irregular meeting times<br> • lack of outlines<br> • UML started last minute<br> • not enough dev merges<br> • didn’t follow branch naming convention<br> • model-view cohesion<br> • missed internal deadlines |
+
+## Reference
+
+The spreadsheet in question: [are we locked in?\!](https://docs.google.com/spreadsheets/d/1SeCeZp9gN4vv3Oo_53L1oKW5QcQJ7pcQsiwD2CWOWv8/edit?usp=sharing)
+
+## Deliverables
+
+1. Addressing TA feedback  
+2. Code Base   
+3. Code Documentation  
+4. Test Cases  
+5. UML Diagram of Object Oriented Design  
+6. Product Backlog  
+7. UI Mockups and Storyboarding  
+8. Sprint Planning and Reviews  
+9. Demonstration  
+10. Tool Use
+
+## Addressing TA Feedback
+
+| What we’ve done | What we could work on |
+| :---- | :---- |
+| • used a dev branch<br> • updated Figma and Wiki | • consistent documentation<br> • contact TA when absent<br> • citing AI use<br> • branch naming convention<br> • define completed user stories |
+
+## Code Base
+
+### Task Organization
+
+Our current organization of our workload is divided between Model and View teams, to which we intended to implement controllers once both were done. This approach relies on a few things to work:
+
+* clear communication between members of both teams  
+* all members working at the same pace  
+* finishing implementation earlier to provide testing time
+
+People working on views are overly dependent on the people working on the model in this structure — a UI is useless when the backend isn’t complete. This fails when the model is not finished quickly enough.
+
+To avoid this, maybe we should be more focused on finishing each user story since that’s what needs to be implemented anyway. Each person would be responsible for ensuring that each feature is implemented, across the Model, Views, and Controllers required. 
+
+Other suggestions are welcome.
+
+#### Proposed Workflow (from October 29 Meeting Notes)
+
+1. **Write the skeleton functions required per user story**  
+2. Base UML diagrams off of skeleton functions  
+3. Decide how classes relate to each other  
+4. Implement UML diagrams in code  
+   a. Write tests as functions are implemented to assess function correctness  
+5. Write appropriate tests for each user story 
+
+### Other Comments
+
+* Any discrepancies between CRC cards and our current Model implementation?
+
+## Code Documentation
+
+### KDoc Summary
+
+```kotlin
+      /**
+      * 'short summary'
+      * 
+      * 'detailed description and/or uses'
+      * 
+      * '(if applicable) fail triggers and fail response'
+      *
+      * @param 'input variable name' 'description of the inputted variable'
+      * @return 'description of what was returned'
+      */ 
+      class className(inputVariableName: Type) {
+         ... 
+         return..
+      }
+```
+
+### AI Citation
+
+```kotlin
+/* The following function is from Microsoft, Copilot, "How do I write a merge sort
+ * in JavaScript?", 2023-08-31
+ */
+```
+
+## Test Cases
+
+| What we have right now | What we need for Part 4 |
+| :---- | :---- |
+| • model test cases<br> • some integration tests (navigation) | • more controller test cases<br> • new test cases for new user stories |
+
+## UML Diagram of OO Design
+
+### Proposed Workflow (from October 29 Meeting Notes)
+
+1. Write the skeleton functions required per user story  
+2. **Base UML diagrams off of skeleton functions**  
+3. Decide how classes relate to each other  
+4. **Implement UML diagrams in code**  
+   1. Write tests as functions are implemented to assess function correctness  
+5. Write appropriate tests for each user story
+
+This UML diagram was not complete before we started writing code. Before we write any more code for the final prototype we should ensure that this is thoroughly hashed out (as in we should finish as much of this as possible tonight).
+
+## Product Backlog
+
+We have three backlogs with the user stories, model tasks, and view tasks. They indicate that before the Part 3 deadline, our app had many individual parts implemented but did not ultimately meet the desired features we sought out for our half-way prototype. It’s hard to say if it accurately represents our progress.
+
+| User Stories | Model | Views |
+| :---- | :---- | :---- |
+| None of the user stories had moved from Ready… | It seems the majority is Done, but some are still In Progress or In Review. | Most tasks are either In Review or In Progress. |
+
+We’ll have to make sure that all the user stories have moved to Done. More to be discussed in the Tool Use section.
+
+## UI Mockups and Storyboarding
+
+We’ve done a pretty good job with our UI mockup and Storyboard, but is it complete? In my review of all the user stories, I found that there were some functions that did not have a clear implementation in our UI design. Refer to the spreadsheet provided at the beginning of this document. Remember to update this documentation as we develop our app further.
+
+## Sprint Planning and Reviews
+
+The quality of our code reviews at every lab session will depend on our actual progress. According to the criteria written on the website, this is what’s expected:
+
+“Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them.”
+
+Therefore, we plan out which user stories we each need to complete by the end of each week (Friday or Saturday). We only have two weeks now.
+
+## Demonstration
+
+We have to plan out how we are to demo our app. This will be presented in front of our professors for Part 3 and in front of the entire lab section for Part 4\. Each should be under five minutes.
+
+\*Note, may not be entirely accurate
+
+### Suggestions:
+
+* bring actual phones  
+* bring multiple devices, perhaps one per role to demonstrate  
+* focus on showing the typical user flow, not miscellaneous features
+
+## Tool Use
+
+### Git Branches
+
+One of the recommendations that the TA mentioned was our use of Git branches. Instead of organizing them and naming them by our names, it should be named after the feature we are working on. Merge and delete each branch as they’re implemented.
+
+Perhaps we could use the following format:
+
+```
+category/specific-feature
+```
+
+Examples:
+
+```
+campsite/campsite-search-filter			// US 01.01.02
+lottery/entrant-leaves-lottery-waitlist		// US 01.02.02
+fix/campsite-search-filter				// US 01.01.02
+```
+
+### Backlog
+
+This is a tool that’s supposed to represent who’s working on what and when. Consistent use of it ensures we know what our progress is without the need to DM anyone.
+
+Make sure to assign yourself to whatever tasks you’re doing. If multiple people are assigned to a task, they should communicate and work together. Also **move your task to the appropriate status.**
+
+* Backlog: not assigned/dropped  
+* Ready: assigned but not WIP  
+* In Progress: WIP  
+* In Review: has a pull request  
+* Done: merged into dev
