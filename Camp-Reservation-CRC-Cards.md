@@ -15,6 +15,7 @@ Lottery
 |Entrants can join the lottery | Entrants |
 |Expire on a given date | Campsite |
 |Set number of lottery winners | LotteryNotification |
+|Set capacity of lottery | |
 |Choose lottery winners from the WaitingList upon expiring | |
 |Notify Entrants of lottery win | |
 |Notify Entrants of lottery loss | |
