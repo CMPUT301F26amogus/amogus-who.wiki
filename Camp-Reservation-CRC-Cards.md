@@ -34,14 +34,12 @@ LotteryNotification : Notification
 |Notify Entrants of the option to accept a lottery win | Lottery |
 |Notify Entrants of available reservation dates |  |
 
-WaitingList           
+WaitilistEntry           
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
-|Add Entrant | Entrant |
-|Remove Entrant | |
-|Provide view of waiting list | |
-|Draw Entrant | |
+|Store user registration of lottery | Entrant |
+|Track entrants entry status | Lottery |
 
 Profile          
 ---------            
