@@ -41,14 +41,15 @@ WaitilistEntry
 |Store user registration of lottery | Entrant |
 |Track entrants entry status | Lottery |
 
-Profile          
+User          
 ---------            
 |Responsibility |  Collaborator|
 |-------------- | -------------|
-|Upload profile image |Entrant |
+|Upload profile image |Entrant|
 |Provide view of entrant information | Administrator |
-|Update personal information | |
+|Update personal information | Owner |
 |Delete profile | |
+|Store notification settings||
 
 Campsite         
 ---------            
@@ -56,12 +57,11 @@ Campsite
 |-------------- | -------------|
 |Reserve campsite |CampsiteReservation |
 |Create campsite |CampsiteOwner |
-|Set expiry date |Lottery|
+| Generate QR Code |Lottery|
 |Update campsite details* | |
 |Upload promotional images | |
 |Provide campsite details | |
 |Rate campsite | |
-|Generate QR Code | |
 *Details refers to: name, location, maximum occupancy, price, rating, promotional image, rules, cancellation policy, availability, and owner
 
 CampsiteReservation         
