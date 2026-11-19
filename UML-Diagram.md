@@ -2,7 +2,15 @@ https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_
 
 https://drive.google.com/file/d/14kFcczuaNTqa351tR0eYwcSYi5-ie72n/view?usp=sharing
 
-# Update() Sequence 
+# Class UML
+
+<img width="100%" alt="Amogus - CRA drawio" src="https://github.com/user-attachments/assets/bc0e72f6-e071-4d8d-80dc-dce6953bef0c" />
+
+***
+
+# Concept Example Sequence UML's
+
+## Update() Sequence 
 <img width="75%" alt="Update Function Diagram" src="https://github.com/user-attachments/assets/c83c5dd8-96d6-4577-a706-06b7493e218c" />
 
 ***
@@ -47,7 +55,7 @@ open fun getMyData() {
 
 ***
 
-# Edited Element Sequence
+## Edited Element Sequence
 
  
 <img width="100%" alt="Edit element diagram" src="https://github.com/user-attachments/assets/5d02180a-35aa-4fbb-9a54-3c38aaada2fe" />
@@ -90,5 +98,4 @@ private fun notifyObservers() {
 }
 ```
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d313e242-2ad5-48c3-ad32-0a8bab0e892e" />
 
