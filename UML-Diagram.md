@@ -4,7 +4,8 @@ https://drive.google.com/file/d/14kFcczuaNTqa351tR0eYwcSYi5-ie72n/view?usp=shari
 
 # Class UML
 
-<img width="100%" alt="Amogus - CRA drawio" src="https://github.com/user-attachments/assets/bc0e72f6-e071-4d8d-80dc-dce6953bef0c" />
+<img width="100%" alt="Amogus - CRA(2) drawio" src="https://github.com/user-attachments/assets/18be602f-4ee6-4225-b806-c6e9a811e2a8" />
+
 
 ***
 
