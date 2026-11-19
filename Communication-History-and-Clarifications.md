@@ -31,5 +31,7 @@ A. A campsite owner can download the QR code as an image file so that they can p
 FYI: During the entire project period (that means, throughout all the parts), you should update CRC cards, UI mock-ups, Storyboards, and Product Backlog properly based on your codebase and progress. If you do not update those things, you will lose points.
 
 Q. US 03.11.01 -- What does it mean for an admin to be a campsite owner or entrant?
+A. Any admin can be their own campsite owner or entrant. They do not pose as another campsite owner or another entrant.
 
 Q. Can a review be independent of a rating?
+A. This is for us to decide for our design.
