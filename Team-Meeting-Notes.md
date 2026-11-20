@@ -336,3 +336,69 @@ Make sure to assign yourself to whatever tasks you’re doing. If multiple peopl
 * In Progress: WIP  
 * In Review: has a pull request  
 * Done: merged into dev
+
+# Nov 19 DEMO and meeting
+
+## DEMO
+
+### It didn't work...
+   * The first screen crashes so the rest can't be accessed
+
+### User Stories
+   * "I get why it's divided like that, but..."
+      * It's hard to know when something is done
+      * Each User Story should be a parent task, while model, view, or controller features should've been sub tasks
+   * OR
+      * Only have User Stories as tasks
+   * User Stories could have better completion conditions
+
+### Don't divide work by MVC, but instead by User Story
+   * Group yourselves in one to one pairs to finish user stories, rather than grouping by model and view roles
+      > That way there is a closer connection / communication between model and view
+
+### Meetings
+   * Frequents meetings are good, but...
+      * Have one big meeting every week
+         > To come together to do merge conflict and resulting bug fixes
+      * Rather than meeting frequently, instead merge frequently, so work is more readily available to connect
+
+### **PROBLEM #1**
+   * Code is there but it isn't connected!
+
+### For Final Demo
+   * Is gonna be a 5 minute presentation
+      * Each member should contribute something!
+      * "Each member should say something"
+   * **Business presentation theme**
+      * To argue your app's appeal as a product
+      * To demonstrate the main appeal of the product
+
+## User Story Questions
+   * Admin can act an actual Campsite Owner or Entrant, adding campsites, and making reservations
+      > US 03.11.01 As an admin, I should be able to be a campsite owner and/or entrant with my admin profile.
+   * Entrants get a notification with a reservation **confirmation**
+      > US 01.05.02 As an entrant, I want to receive reservation by notification or downloadable CSV.
+   * Entrants get a notification confirming a **reservation** cancelation
+      > US 01.07.02 As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV.
+
+***
+
+## Meeting
+
+### _**"Big One"**_
+   * **WRITE MORE SPECIFIC USER STORY TESTS**
+
+### Backlog and Issues
+   * Parent issues are User Stories themselves
+   * Sub issues are features / Conditions of Completion (CoC)
+   * ***When User Stories are picked up***
+      * Go through and write ***_defined_ Conditions of Completion***
+
+### UML Usage
+   * Can write code before updating UML, ***However!***
+      * ***UML should be updated frequently!!***
+         * (Add features / classes as they are completed)
+         * DO NOT wait until major deadlines to update!
+
+### User Story Assignments
+   * Refer to the spreadsheet
