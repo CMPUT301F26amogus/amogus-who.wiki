@@ -390,9 +390,12 @@ Make sure to assign yourself to whatever tasks you’re doing. If multiple peopl
 
 ### Backlog and Issues
    * Parent issues are User Stories themselves
-   * Sub issues are features / Conditions of Completion (CoC)
+   * ~~Sub issues are features / Conditions of Completion (CoC)~~
+   * Features and _Conditions of Completion_ (CoC) should be written as a checklist in the description of the issue
+      > So that it is all in one place and readable at a glance
    * ***When User Stories are picked up***
       * Go through and write ***_defined_ Conditions of Completion***
+      * **TDD Test Driven Development:** write test cases matching the **CoC** before writing code
 
 ### UML Usage
    * Can write code before updating UML, ***However!***
