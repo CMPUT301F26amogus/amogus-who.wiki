@@ -1,10 +1,8 @@
-https://lucid.app/lucidchart/93daf050-5d36-4b70-82c3-97db61bf1bac/edit?viewport_loc=-2083%2C-640%2C3098%2C2429%2C0_0&invitationId=inv_11a2bb34-4948-4491-bc01-13a5414e3a9f
-
 https://drive.google.com/file/d/14kFcczuaNTqa351tR0eYwcSYi5-ie72n/view?usp=sharing
 
 # Class UML
 
-<img width="100%" alt="Amogus - CRA(2) drawio" src="https://github.com/user-attachments/assets/18be602f-4ee6-4225-b806-c6e9a811e2a8" />
+<img width="618" height="530" alt="image" src="https://github.com/user-attachments/assets/ecb3ac37-8fbd-44f9-99e8-1f001a139b11" />
 
 
 ***
