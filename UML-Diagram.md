@@ -2,7 +2,7 @@ https://drive.google.com/file/d/14kFcczuaNTqa351tR0eYwcSYi5-ie72n/view?usp=shari
 
 # Class UML
 
-<img width="618" height="530" alt="image" src="https://github.com/user-attachments/assets/ecb3ac37-8fbd-44f9-99e8-1f001a139b11" />
+<img width="3077" height="2576" alt="Amogus - CRA drawio" src="https://github.com/user-attachments/assets/b310b26c-8630-4365-88e6-f0428d1be010" />
 
 
 ***
