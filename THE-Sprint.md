@@ -137,7 +137,7 @@ Fully implemented and working app was committed 2026-11-30, to main.
 | 02.04.07 | Owner Waitlist Capacity | [#31](https://github.com/CMPUT301F26amogus/amogus-who/issues/31) | Closed | nollidev, Huiyan6 | Medium | 1 | user_Campsite Owner, data_Alter |
 | 02.04.08 | List Campsites of Multiple Owners in One Lottery | [#174](https://github.com/CMPUT301F26amogus/amogus-who/issues/174) | Closed | nollidev, Huiyan6 | High | - | user_Campsite Owner, data_Alter, Campsite |
 | 02.05.01 | Owner Winners Draw | [#29](https://github.com/CMPUT301F26amogus/amogus-who/issues/29) | Closed | mo-adet, Huiyan6 | High | 1 | user_Campsite Owner, data_Alter, half-way prototype |
-| 02.06.01 | Owner Bookings View | [#28](https://github.com/CMPUT301F26amogus/amogus-who/issues/28) | Open | nollidev, averykom, layomi-lab | High | 2 | user_Campsite Owner, data_Pull, half-way prototype |
+| 02.06.01 | Owner Bookings View | [#28](https://github.com/CMPUT301F26amogus/amogus-who/issues/28) | Closed | nollidev, averykom, layomi-lab | High | 2 | user_Campsite Owner, data_Pull, half-way prototype |
 | 02.07.01 | Owner Active Reservation View | [#26](https://github.com/CMPUT301F26amogus/amogus-who/issues/26) | Closed | nollidev, averykom | High | 3 | user_Campsite Owner, data_Pull, reservation, half-way prototype |
 | 02.07.02 | Owner Reservation History | [#25](https://github.com/CMPUT301F26amogus/amogus-who/issues/25) | Closed | nollidev, averykom | High | 2 | user_Campsite Owner, data_Pull, reservation |
 | 02.07.03 | Owner Cancellation Review | [#23](https://github.com/CMPUT301F26amogus/amogus-who/issues/23) | Closed | nollidev, averykom | High | 3 | user_Campsite Owner, data_Pull, reservation, half-way prototype |
@@ -148,12 +148,12 @@ Fully implemented and working app was committed 2026-11-30, to main.
 | 02.11.01 | Owner Policy Confirmation | [#16](https://github.com/CMPUT301F26amogus/amogus-who/issues/16) | Closed | averykom, ABrockma | High | 1 | user_Entrant |
 | 02.12.01 | Owner Reserver Messages | [#14](https://github.com/CMPUT301F26amogus/amogus-who/issues/14) | Closed | mo-adet, Huiyan6 | Low | 5 | user_Campsite Owner, user_Entrant |
 | 03.01.01 | Admin Campsite Removal | [#12](https://github.com/CMPUT301F26amogus/amogus-who/issues/12) | Closed | layomi-lab | Medium | 1 | user_Admin, data_Remove, Campsite |
-| 03.02.01 | Admin Profile Removal | [#11](https://github.com/CMPUT301F26amogus/amogus-who/issues/11) | Open | nollidev, averykom, Huiyan6 | Medium | 1 | user_Admin, data_Remove |
+| 03.02.01 | Admin Profile Removal | [#11](https://github.com/CMPUT301F26amogus/amogus-who/issues/11) | Closed | nollidev, averykom, Huiyan6 | Medium | 1 | user_Admin, data_Remove |
 | 03.03.01 | Admin Image Removal | [#10](https://github.com/CMPUT301F26amogus/amogus-who/issues/10) | Closed | averykom | Medium | 1 | user_Admin, data_Remove |
 | 03.04.01 | Admin Campsite Browsing | [#9](https://github.com/CMPUT301F26amogus/amogus-who/issues/9) | Closed | layomi-lab | High | 1 | user_Admin, data_Pull, Campsite |
-| 03.05.01 | Admin Profile Browsing | [#8](https://github.com/CMPUT301F26amogus/amogus-who/issues/8) | Open | nollidev, averykom, Huiyan6 | High | 1 | user_Admin, data_Pull |
+| 03.05.01 | Admin Profile Browsing | [#8](https://github.com/CMPUT301F26amogus/amogus-who/issues/8) | Closed | nollidev, averykom, Huiyan6 | High | 1 | user_Admin, data_Pull |
 | 03.06.01 | Admin Image Browsing | [#7](https://github.com/CMPUT301F26amogus/amogus-who/issues/7) | Closed | averykom | Medium | 2 | user_Admin, data_Pull, data_Alter |
-| 03.07.01 | Admin Campsite Owner Removal | [#6](https://github.com/CMPUT301F26amogus/amogus-who/issues/6) | Open | nollidev, averykom, Huiyan6 | Medium | 1 | user_Admin, user_Campsite Owner, data_Alter |
+| 03.07.01 | Admin Campsite Owner Removal | [#6](https://github.com/CMPUT301F26amogus/amogus-who/issues/6) | Closed | nollidev, averykom, Huiyan6 | Medium | 1 | user_Admin, user_Campsite Owner, data_Alter |
 | 03.08.01 | Admin Notification Log Review | [#5](https://github.com/CMPUT301F26amogus/amogus-who/issues/5) | Closed | averykom | Low | 1 | user_Admin, data_Pull, Notification |
 | 03.09.01 | Remove Campsite Ratings | [#175](https://github.com/CMPUT301F26amogus/amogus-who/issues/175) | Closed | CashPopik, layomi-lab | High | - | user_Admin, data_Remove, Campsite |
 | 03.10.01 | Remove Campsite Reviews | [#176](https://github.com/CMPUT301F26amogus/amogus-who/issues/176) | Closed | CashPopik, layomi-lab | High | - | user_Admin, data_Remove, Campsite |
