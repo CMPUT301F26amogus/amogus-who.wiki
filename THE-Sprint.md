@@ -15,7 +15,6 @@ Sprint Timeline: Nov 19 - Nov 30
 
 | US ID | Title | Assignees |
 |---|---|---|
-| 01.01.01 | Search for Campsite | ABrockma, layomi-lab |
 | 01.01.01 | Search for Campsites | ABrockma, layomi-lab |
 | 01.01.02 | Filter Campsite | ABrockma, layomi-lab |
 | 01.01.03 | List of Campsites based on Filters | ABrockma, layomi-lab |
@@ -92,7 +91,6 @@ Fully implemented and working app was committed 2026-11-30, to main.
 ## Table of the Sprint Results
 | US ID | Title | Issue | Status | Assignees | Risk | Story Points | Other Labels |
 |---|---|---|---|---|---|---|---|
-| 01.01.01 | Search for Campsite | [#1](https://github.com/CMPUT301F26amogus/amogus-who/issues/1) | Closed | ABrockma, layomi-lab | - | - | - |
 | 01.01.01 | Search for Campsites | [#13](https://github.com/CMPUT301F26amogus/amogus-who/issues/13) | Closed | ABrockma, layomi-lab | High | 3 | user_Entrant, data_Pull, Campsite, search, half-way prototype |
 | 01.01.02 | Filter Campsite | [#15](https://github.com/CMPUT301F26amogus/amogus-who/issues/15) | Closed | ABrockma, layomi-lab | Medium | 3 | user_Entrant, data_Pull, Campsite, search |
 | 01.01.03 | List of Campsites based on Filters | [#19](https://github.com/CMPUT301F26amogus/amogus-who/issues/19) | Closed | ABrockma, layomi-lab | Medium | 3 | user_Entrant, data_Pull, Campsite, search |
