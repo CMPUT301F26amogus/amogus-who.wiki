@@ -7,4 +7,5 @@
 
 ## Pages Storyboarding
 
-<img width="100%" alt="CRA Story board" src="https://github.com/user-attachments/assets/cd4b2455-9bde-4fd4-ac55-c19b89fb8bd6" />
+<img width="100%" alt="Campsite Reservation app" src="https://github.com/user-attachments/assets/6bae6bc9-e0b2-4c00-a48e-578e2409ae7b" />
+
