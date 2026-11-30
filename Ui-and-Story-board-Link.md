@@ -7,4 +7,4 @@
 
 ## Pages Storyboarding
 
-<img width="100%" alt="CRA SB(2)" src="https://github.com/user-attachments/assets/d2636b47-ede7-4136-8d15-cbe32bdbaa78" />
+<img width="100%" alt="CRA Story board" src="https://github.com/user-attachments/assets/cd4b2455-9bde-4fd4-ac55-c19b89fb8bd6" />
